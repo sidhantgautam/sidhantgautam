@@ -41,7 +41,7 @@ Computer Science Graduate (B.Tech AI & ML, 2025) passionate about building scala
 
 ## 📌 Featured Projects
 
-### 🎬 [Netflix Imitation](https://github.com/sidhantgautam/netflix-imitation)
+### 🎬 [Netflix Imitation](https://github.com/sidhantgautam/imitationNetflix)
 Built a Netflix-style streaming interface with authentication and dynamic browsing features.
 
 **Tech Stack:** React.js, Redux, Firebase
